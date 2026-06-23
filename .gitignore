@@ -1,0 +1,64 @@
+# STM32CubeMX / STM32CubeIDE generated files
+*.mxproject
+*.launch
+*.ld
+
+# Build output
+Debug/
+Release/
+build/
+*/build/
+
+# IDE files
+.settings/
+.project
+.cproject
+.idea/
+.vscode/
+*.ioc.bak*
+
+# Object files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+
+# Listing files
+*.list
+*.listing
+
+# Dependency files
+*.d
+*.dep
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.dll
+*.so
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# STM32CubeProgrammer
+*.stldr
+
+# CubeMX temporary
+.mxproject_tmp
